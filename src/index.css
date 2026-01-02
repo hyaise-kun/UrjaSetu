@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Premium Dark Palette - Restored for Graph/UI support */
+  --color-primary: #22d3ee;
+  --color-secondary: #a78bfa;
+  --color-accent: #f472b6;
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-text-main: #f1f5f9;
+  --color-text-muted: #94a3b8;
+
+  --shadow-neon: 0 0 15px rgba(34, 211, 238, 0.4);
+}
+
+body {
+  @apply bg-[#0f172a] text-slate-100 antialiased overflow-x-hidden selection:bg-cyan-500/30;
+  touch-action: manipulation;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Glassmorphism Utilities - Simplified for standard UI support */
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-lg;
+}
+
+.glass-card {
+  @apply bg-slate-800/50 backdrop-blur-sm border border-white/5 shadow-md;
+}
+
+/* Hide scrollbar for clean UI but keep functionality */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
