@@ -1,16 +1,41 @@
-# React + Vite
+# ⚡ UrjaSetu – Smart Energy Tracking Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+UrjaSetu is a user-friendly platform that helps households track daily electricity usage and understand consumption patterns through simple insights.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 📅 Calendar-based daily electricity logging  
+- 🔌 Appliance registration for personalized tracking  
+- 📊 Daily insights (Higher / Similar / Lower usage)  
+- 👨‍👩‍👧 Designed for all users, including non-technical users  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Language: C++ / (add your actual stack)
+- Tools: Git, VS Code
+- (Add framework if any: React, Flutter, etc.)
+
+---
+
+## 📸 Demo
+
+(Add screenshots here if possible)
+
+---
+
+## 💡 Problem It Solves
+
+Most users don’t understand their electricity consumption patterns.  
+UrjaSetu simplifies this by giving **easy-to-understand daily feedback**, helping users reduce unnecessary usage.
+
+---
+
+## ⚙️ How to Run
+
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/your-username/urjasetu
